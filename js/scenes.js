@@ -52,9 +52,9 @@
           (i % 2 ? 'keyPoints="1;0" keyTimes="0;1" calcMode="linear" ' : '') + 'path="' + l[1] + '"/></rect>';
       }).join('') + '</g>' +
       '<g class="net-dev net-main"><use href="#i-laptop" x="34" y="76" width="56" height="56"/></g>' +
-      '<g class="net-dev net-other" style="--i:0"><use href="#i-phone" x="152" y="10" width="56" height="56"/></g>' +
-      '<g class="net-dev net-other" style="--i:1"><use href="#i-server" x="270" y="76" width="56" height="56"/></g>' +
-      '<g class="net-dev net-other" style="--i:2"><use href="#i-printer" x="152" y="136" width="56" height="56"/></g>' +
+      '<g class="net-dev net-other" data-css="--i:0"><use href="#i-phone" x="152" y="10" width="56" height="56"/></g>' +
+      '<g class="net-dev net-other" data-css="--i:1"><use href="#i-server" x="270" y="76" width="56" height="56"/></g>' +
+      '<g class="net-dev net-other" data-css="--i:2"><use href="#i-printer" x="152" y="136" width="56" height="56"/></g>' +
       '<g class="net-q"><circle cx="98" cy="68" r="13"/><text x="98" y="73.500">?</text></g>' +
       '<g class="net-talk t1"><rect x="14" y="142" width="66" height="26" rx="13"/><text x="47" y="159.500">Prêt ?</text></g>' +
       '<g class="net-talk t2"><rect x="282" y="40" width="66" height="26" rx="13"/><text x="315" y="57.500">Reçu !</text></g>' +
