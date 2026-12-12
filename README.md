@@ -20,19 +20,6 @@ Environ 75 réponses à donner, 20 minutes de jeu. À la fin, le bouton
 l'élève, notions à revoir, schéma récapitulatif, mémo complet, QR code et lien
 pour rejouer.
 
-## Mettre le site en ligne (GitHub Pages)
-
-1. Fusionner cette branche dans `main`.
-2. Sur GitHub : **Settings → Pages → Build and deployment**, choisir
-   **Source : Deploy from a branch**, puis **Branch : `main`**, dossier
-   **`/ (root)`**, et **Save**.
-3. Après une à deux minutes, le site est disponible à l'adresse
-   <https://makkura9.github.io/revision-internet-web/>.
-
-Le lien et le QR code affichés dans le site reprennent automatiquement
-l'adresse à laquelle il est consulté. L'adresse écrite dans `js/data.js`
-(`RX.SITE.url`) ne sert que lorsque le site est ouvert en local.
-
 ## En classe
 
 - **Faire venir les élèves sur le site** : sur l'écran d'accueil, « Afficher le
